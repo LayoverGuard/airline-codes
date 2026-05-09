@@ -1,0 +1,55 @@
+{
+  "name": "@layoverguard/airline-codes",
+  "version": "0.1.0",
+  "description": "Commercial passenger airline code lookup for JavaScript and TypeScript.",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "check": "tsc --noEmit",
+    "test": "vitest run",
+    "prepublishOnly": "npm run check && npm run test && npm run build"
+  },
+  "keywords": [
+    "airline",
+    "airlines",
+    "iata",
+    "airline-codes",
+    "travel-data",
+    "typescript",
+    "javascript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/layoverguard/airline-codes.git",
+    "directory": "packages/js"
+  },
+  "bugs": {
+    "url": "https://github.com/layoverguard/airline-codes/issues"
+  },
+  "homepage": "https://github.com/layoverguard/airline-codes#readme",
+  "devDependencies": {
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.5"
+  },
+  "sideEffects": false
+}

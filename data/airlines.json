@@ -1,0 +1,3382 @@
+[
+  {
+    "iataCode": "0N",
+    "name": "North Star Air"
+  },
+  {
+    "iataCode": "0V",
+    "name": "Vietnam Air Service"
+  },
+  {
+    "iataCode": "2A",
+    "name": "Air Astra"
+  },
+  {
+    "iataCode": "2D",
+    "name": "Eastern Airlines"
+  },
+  {
+    "iataCode": "2E",
+    "name": "Smokey Bay Air"
+  },
+  {
+    "iataCode": "2F",
+    "name": "Azul Conecta"
+  },
+  {
+    "iataCode": "2I",
+    "name": "Star Peru"
+  },
+  {
+    "iataCode": "2J",
+    "name": "Air Burkina"
+  },
+  {
+    "iataCode": "2K",
+    "name": "Avianca Ecuador"
+  },
+  {
+    "iataCode": "2L",
+    "name": "Helvetic Airways"
+  },
+  {
+    "iataCode": "2M",
+    "name": "Maya Island Air"
+  },
+  {
+    "iataCode": "2N",
+    "name": "SmartLynx Airlines Malta"
+  },
+  {
+    "iataCode": "2O",
+    "name": "Island Air Service"
+  },
+  {
+    "iataCode": "2P",
+    "name": "PAL Express"
+  },
+  {
+    "iataCode": "2S",
+    "name": "Southwind Airlines"
+  },
+  {
+    "iataCode": "2T",
+    "name": "BermudAir"
+  },
+  {
+    "iataCode": "2U",
+    "name": "Fly Khiva Group"
+  },
+  {
+    "iataCode": "2W",
+    "name": "World2Fly"
+  },
+  {
+    "iataCode": "3C",
+    "name": "Air Chathams"
+  },
+  {
+    "iataCode": "3E",
+    "name": "Electra Airways"
+  },
+  {
+    "iataCode": "3F",
+    "name": "FlyOne Armenia"
+  },
+  {
+    "iataCode": "3H",
+    "name": "Air Inuit"
+  },
+  {
+    "iataCode": "3L",
+    "name": "Hi Fly (Malta)"
+  },
+  {
+    "iataCode": "3N",
+    "name": "Air Urga"
+  },
+  {
+    "iataCode": "3O",
+    "name": "Air Arabia Maroc"
+  },
+  {
+    "iataCode": "3P",
+    "name": "World2Fly Portugal"
+  },
+  {
+    "iataCode": "3R",
+    "name": "Divi Divi Air"
+  },
+  {
+    "iataCode": "3T",
+    "name": "Tarco Aviation"
+  },
+  {
+    "iataCode": "3U",
+    "name": "Sichuan Airlines"
+  },
+  {
+    "iataCode": "3V",
+    "name": "ASL Airlines Belgium"
+  },
+  {
+    "iataCode": "3W",
+    "name": "Malawian Airlines"
+  },
+  {
+    "iataCode": "3Y",
+    "name": "PT. My Indo Airlines"
+  },
+  {
+    "iataCode": "3Z",
+    "name": "Smartwings Poland"
+  },
+  {
+    "iataCode": "4A",
+    "name": "Atsa Airlines"
+  },
+  {
+    "iataCode": "4B",
+    "name": "Boutique Air"
+  },
+  {
+    "iataCode": "4C",
+    "name": "LATAM Airlines Colombia"
+  },
+  {
+    "iataCode": "4D",
+    "name": "Flyyo"
+  },
+  {
+    "iataCode": "4E",
+    "name": "Stabo Air"
+  },
+  {
+    "iataCode": "4G",
+    "name": "Gazpromavia Aviation"
+  },
+  {
+    "iataCode": "4H",
+    "name": "Air Congo"
+  },
+  {
+    "iataCode": "4K",
+    "name": "Freedom Airline Express"
+  },
+  {
+    "iataCode": "4L",
+    "name": "OneClick Airways"
+  },
+  {
+    "iataCode": "4M",
+    "name": "Mavi Gok Airlines"
+  },
+  {
+    "iataCode": "4N",
+    "name": "Air North"
+  },
+  {
+    "iataCode": "4O",
+    "name": "Air Montenegro"
+  },
+  {
+    "iataCode": "4R",
+    "name": "Star East Airline"
+  },
+  {
+    "iataCode": "4S",
+    "name": "Red Sea Airlines"
+  },
+  {
+    "iataCode": "4T",
+    "name": "Rise Air"
+  },
+  {
+    "iataCode": "4U",
+    "name": "XeJet"
+  },
+  {
+    "iataCode": "4V",
+    "name": "Vision Air"
+  },
+  {
+    "iataCode": "4W",
+    "name": "Warbelow's Air Ventures"
+  },
+  {
+    "iataCode": "4X",
+    "name": "Avion Express Malta"
+  },
+  {
+    "iataCode": "4Y",
+    "name": "Discover Airlines"
+  },
+  {
+    "iataCode": "4Z",
+    "name": "Airlink"
+  },
+  {
+    "iataCode": "5D",
+    "name": "Aeromexico Connect"
+  },
+  {
+    "iataCode": "5E",
+    "name": "Aero"
+  },
+  {
+    "iataCode": "5F",
+    "name": "FLYONE"
+  },
+  {
+    "iataCode": "5G",
+    "name": "Shirak Avia"
+  },
+  {
+    "iataCode": "5H",
+    "name": "ASL Airlines Ireland"
+  },
+  {
+    "iataCode": "5I",
+    "name": "Alsa Grupo"
+  },
+  {
+    "iataCode": "5J",
+    "name": "Cebu Pacific"
+  },
+  {
+    "iataCode": "5K",
+    "name": "Hi Fly"
+  },
+  {
+    "iataCode": "5L",
+    "name": "LIAT"
+  },
+  {
+    "iataCode": "5M",
+    "name": "Montserrat Airways"
+  },
+  {
+    "iataCode": "5N",
+    "name": "Smartavia"
+  },
+  {
+    "iataCode": "5O",
+    "name": "ASL Airlines France"
+  },
+  {
+    "iataCode": "5R",
+    "name": "Rutaca Airlines"
+  },
+  {
+    "iataCode": "5S",
+    "name": "Global Air Transport"
+  },
+  {
+    "iataCode": "5T",
+    "name": "Canadian North"
+  },
+  {
+    "iataCode": "5U",
+    "name": "TAG Airlines"
+  },
+  {
+    "iataCode": "5W",
+    "name": "Wizz Air Abu Dhabi"
+  },
+  {
+    "iataCode": "5Z",
+    "name": "CemAir"
+  },
+  {
+    "iataCode": "6A",
+    "name": "Armenia Airways"
+  },
+  {
+    "iataCode": "6B",
+    "name": "TUIfly Nordic"
+  },
+  {
+    "iataCode": "6D",
+    "name": "Smartwings Slovakia"
+  },
+  {
+    "iataCode": "6E",
+    "name": "IndiGo"
+  },
+  {
+    "iataCode": "6F",
+    "name": "Fox Aircraft"
+  },
+  {
+    "iataCode": "6G",
+    "name": "AeroRegional"
+  },
+  {
+    "iataCode": "6H",
+    "name": "Israir"
+  },
+  {
+    "iataCode": "6I",
+    "name": "Air Alsie"
+  },
+  {
+    "iataCode": "6J",
+    "name": "Solaseed Air"
+  },
+  {
+    "iataCode": "6K",
+    "name": "Air Anka Airlines"
+  },
+  {
+    "iataCode": "6O",
+    "name": "Iberojet"
+  },
+  {
+    "iataCode": "6R",
+    "name": "ALROSA Air Company"
+  },
+  {
+    "iataCode": "6V",
+    "name": "Levu Transporte aereo e logist"
+  },
+  {
+    "iataCode": "6Y",
+    "name": "SmartLynx Airlines"
+  },
+  {
+    "iataCode": "7B",
+    "name": "CVSky"
+  },
+  {
+    "iataCode": "7C",
+    "name": "Jeju Air"
+  },
+  {
+    "iataCode": "7D",
+    "name": "Maluti Sky"
+  },
+  {
+    "iataCode": "7E",
+    "name": "Sylt Air"
+  },
+  {
+    "iataCode": "7F",
+    "name": "Fanjet Express"
+  },
+  {
+    "iataCode": "7G",
+    "name": "Star Flyer"
+  },
+  {
+    "iataCode": "7I",
+    "name": "Air Libya"
+  },
+  {
+    "iataCode": "7J",
+    "name": "Tajik Air"
+  },
+  {
+    "iataCode": "7M",
+    "name": "Mayair"
+  },
+  {
+    "iataCode": "7O",
+    "name": "Travel Service Hungary"
+  },
+  {
+    "iataCode": "7P",
+    "name": "Air Panama"
+  },
+  {
+    "iataCode": "7Q",
+    "name": "FlyOne Asia"
+  },
+  {
+    "iataCode": "7R",
+    "name": "RusLine"
+  },
+  {
+    "iataCode": "7S",
+    "name": "Ryan Air"
+  },
+  {
+    "iataCode": "7U",
+    "name": "Commercial Aviation Services"
+  },
+  {
+    "iataCode": "7W",
+    "name": "Wind Rose"
+  },
+  {
+    "iataCode": "7Y",
+    "name": "Mann Yadanarpon Airlines"
+  },
+  {
+    "iataCode": "7Z",
+    "name": "Z Air"
+  },
+  {
+    "iataCode": "8A",
+    "name": "Panama Airways"
+  },
+  {
+    "iataCode": "8B",
+    "name": "TransNusa"
+  },
+  {
+    "iataCode": "8D",
+    "name": "Fits Aviation"
+  },
+  {
+    "iataCode": "8E",
+    "name": "Bering Air"
+  },
+  {
+    "iataCode": "8F",
+    "name": "STP Airways"
+  },
+  {
+    "iataCode": "8G",
+    "name": "Aero Dili"
+  },
+  {
+    "iataCode": "8H",
+    "name": "BH Air"
+  },
+  {
+    "iataCode": "8I",
+    "name": "Myway Airlines"
+  },
+  {
+    "iataCode": "8J",
+    "name": "Ecojet"
+  },
+  {
+    "iataCode": "8L",
+    "name": "Lucky Air"
+  },
+  {
+    "iataCode": "8M",
+    "name": "Myanmar Airways International"
+  },
+  {
+    "iataCode": "8N",
+    "name": "Regional Air Services"
+  },
+  {
+    "iataCode": "8O",
+    "name": "West Coast Air"
+  },
+  {
+    "iataCode": "8P",
+    "name": "Pacific Coastal Airlines"
+  },
+  {
+    "iataCode": "8R",
+    "name": "Amelia"
+  },
+  {
+    "iataCode": "8T",
+    "name": "Air Tindi"
+  },
+  {
+    "iataCode": "8U",
+    "name": "Afriqiyah Airways"
+  },
+  {
+    "iataCode": "8W",
+    "name": "Fly Always"
+  },
+  {
+    "iataCode": "8Z",
+    "name": "Congo Airways"
+  },
+  {
+    "iataCode": "9C",
+    "name": "Spring Airlines"
+  },
+  {
+    "iataCode": "9D",
+    "name": "Genghis Khan Airlines"
+  },
+  {
+    "iataCode": "9E",
+    "name": "Endeavor Air"
+  },
+  {
+    "iataCode": "9G",
+    "name": "Sun Phu Quoc Airways"
+  },
+  {
+    "iataCode": "9H",
+    "name": "Air Changan"
+  },
+  {
+    "iataCode": "9I",
+    "name": "Alliance Air"
+  },
+  {
+    "iataCode": "9K",
+    "name": "Cape Air"
+  },
+  {
+    "iataCode": "9L",
+    "name": "AirTanker Services"
+  },
+  {
+    "iataCode": "9M",
+    "name": "Central Mountain Air"
+  },
+  {
+    "iataCode": "9N",
+    "name": "Tropic Air"
+  },
+  {
+    "iataCode": "9Q",
+    "name": "Caicos Express Airways"
+  },
+  {
+    "iataCode": "9R",
+    "name": "Satena"
+  },
+  {
+    "iataCode": "9S",
+    "name": "Sam Air"
+  },
+  {
+    "iataCode": "9V",
+    "name": "Avior"
+  },
+  {
+    "iataCode": "9X",
+    "name": "Southern Airways Express"
+  },
+  {
+    "iataCode": "A0",
+    "name": "BA Euroflyer"
+  },
+  {
+    "iataCode": "A2",
+    "name": "Anima Wings"
+  },
+  {
+    "iataCode": "A3",
+    "name": "Aegean Airlines"
+  },
+  {
+    "iataCode": "A4",
+    "name": "Azimuth Airlines"
+  },
+  {
+    "iataCode": "A5",
+    "name": "Hop!"
+  },
+  {
+    "iataCode": "A6",
+    "name": "Air Travel Co Ltd"
+  },
+  {
+    "iataCode": "A9",
+    "name": "Georgian Airways"
+  },
+  {
+    "iataCode": "AA",
+    "name": "American Airlines"
+  },
+  {
+    "iataCode": "AC",
+    "name": "Air Canada"
+  },
+  {
+    "iataCode": "AD",
+    "name": "Azul Brazilian Airlines"
+  },
+  {
+    "iataCode": "AE",
+    "name": "Mandarin Airlines"
+  },
+  {
+    "iataCode": "AF",
+    "name": "Air France"
+  },
+  {
+    "iataCode": "AG",
+    "name": "Aruba Airlines"
+  },
+  {
+    "iataCode": "AH",
+    "name": "Air Algerie"
+  },
+  {
+    "iataCode": "AI",
+    "name": "Air India"
+  },
+  {
+    "iataCode": "AJ",
+    "name": "Aztec Worldwide Airlines"
+  },
+  {
+    "iataCode": "AK",
+    "name": "AirAsia"
+  },
+  {
+    "iataCode": "AM",
+    "name": "Aeromexico"
+  },
+  {
+    "iataCode": "AN",
+    "name": "Advanced Air"
+  },
+  {
+    "iataCode": "AO",
+    "name": "Air Juan"
+  },
+  {
+    "iataCode": "AP",
+    "name": "Alba Star"
+  },
+  {
+    "iataCode": "AQ",
+    "name": "9 Air"
+  },
+  {
+    "iataCode": "AR",
+    "name": "Aerolineas Argentinas"
+  },
+  {
+    "iataCode": "AS",
+    "name": "Alaska Airlines"
+  },
+  {
+    "iataCode": "AT",
+    "name": "Royal Air Maroc"
+  },
+  {
+    "iataCode": "AV",
+    "name": "Avianca"
+  },
+  {
+    "iataCode": "AW",
+    "name": "Africa World Airlines"
+  },
+  {
+    "iataCode": "AY",
+    "name": "Finnair"
+  },
+  {
+    "iataCode": "AZ",
+    "name": "ITA Airways"
+  },
+  {
+    "iataCode": "B0",
+    "name": "La Compagnie"
+  },
+  {
+    "iataCode": "B2",
+    "name": "Belavia"
+  },
+  {
+    "iataCode": "B3",
+    "name": "Bhutan Airlines"
+  },
+  {
+    "iataCode": "B4",
+    "name": "Beond Simdi"
+  },
+  {
+    "iataCode": "B5",
+    "name": "BBN Airlines"
+  },
+  {
+    "iataCode": "B6",
+    "name": "JetBlue"
+  },
+  {
+    "iataCode": "B7",
+    "name": "Uni Airways"
+  },
+  {
+    "iataCode": "B8",
+    "name": "Eritrean Airlines"
+  },
+  {
+    "iataCode": "B9",
+    "name": "Iran Airtour"
+  },
+  {
+    "iataCode": "BA",
+    "name": "British Airways"
+  },
+  {
+    "iataCode": "BB",
+    "name": "Seaborne Airlines"
+  },
+  {
+    "iataCode": "BC",
+    "name": "Skymark Airlines"
+  },
+  {
+    "iataCode": "BD",
+    "name": "Cambodia Airways"
+  },
+  {
+    "iataCode": "BF",
+    "name": "French bee"
+  },
+  {
+    "iataCode": "BG",
+    "name": "Biman Bangladesh Airlines"
+  },
+  {
+    "iataCode": "BH",
+    "name": "Bismillah Airlines"
+  },
+  {
+    "iataCode": "BI",
+    "name": "Royal Brunei Airlines"
+  },
+  {
+    "iataCode": "BJ",
+    "name": "Nouvelair"
+  },
+  {
+    "iataCode": "BK",
+    "name": "Okay Airways"
+  },
+  {
+    "iataCode": "BL",
+    "name": "Jetstar Pacific"
+  },
+  {
+    "iataCode": "BN",
+    "name": "Luxwing"
+  },
+  {
+    "iataCode": "BP",
+    "name": "Air Botswana"
+  },
+  {
+    "iataCode": "BQ",
+    "name": "Sky Alps"
+  },
+  {
+    "iataCode": "BR",
+    "name": "EVA Air"
+  },
+  {
+    "iataCode": "BS",
+    "name": "US-Bangla Airlines"
+  },
+  {
+    "iataCode": "BT",
+    "name": "Air Baltic"
+  },
+  {
+    "iataCode": "BU",
+    "name": "CAA"
+  },
+  {
+    "iataCode": "BV",
+    "name": "Toki Air"
+  },
+  {
+    "iataCode": "BW",
+    "name": "Caribbean Airlines"
+  },
+  {
+    "iataCode": "BX",
+    "name": "Air Busan"
+  },
+  {
+    "iataCode": "BY",
+    "name": "Thomson Airways"
+  },
+  {
+    "iataCode": "BZ",
+    "name": "Bluebird Airways"
+  },
+  {
+    "iataCode": "C2",
+    "name": "CEIBA Intercontinental"
+  },
+  {
+    "iataCode": "C3",
+    "name": "Trade Air Ltd."
+  },
+  {
+    "iataCode": "C5",
+    "name": "CommutAir"
+  },
+  {
+    "iataCode": "C7",
+    "name": "Cinnamon Air"
+  },
+  {
+    "iataCode": "C8",
+    "name": "Cronos Airlines"
+  },
+  {
+    "iataCode": "C9",
+    "name": "Alphaland Aviation"
+  },
+  {
+    "iataCode": "CA",
+    "name": "Air China"
+  },
+  {
+    "iataCode": "CB",
+    "name": "Air Belgium"
+  },
+  {
+    "iataCode": "CC",
+    "name": "Air Atlanta Icelandic"
+  },
+  {
+    "iataCode": "CD",
+    "name": "Corendon Dutch Airlines"
+  },
+  {
+    "iataCode": "CE",
+    "name": "Chalair"
+  },
+  {
+    "iataCode": "CG",
+    "name": "PNG Air"
+  },
+  {
+    "iataCode": "CH",
+    "name": "Royal Airways"
+  },
+  {
+    "iataCode": "CI",
+    "name": "China Airlines"
+  },
+  {
+    "iataCode": "CJ",
+    "name": "BA City Flyer"
+  },
+  {
+    "iataCode": "CL",
+    "name": "Lufthansa CityLine"
+  },
+  {
+    "iataCode": "CM",
+    "name": "Copa Airlines"
+  },
+  {
+    "iataCode": "CN",
+    "name": "Grand China Air"
+  },
+  {
+    "iataCode": "CQ",
+    "name": "Coastal Air"
+  },
+  {
+    "iataCode": "CS",
+    "name": "Chair Airlines"
+  },
+  {
+    "iataCode": "CT",
+    "name": "Air Atlanta"
+  },
+  {
+    "iataCode": "CU",
+    "name": "Cubana de Aviacion"
+  },
+  {
+    "iataCode": "CW",
+    "name": "SkyWest Charter"
+  },
+  {
+    "iataCode": "CX",
+    "name": "Cathay Pacific"
+  },
+  {
+    "iataCode": "CY",
+    "name": "Cyprus Airways"
+  },
+  {
+    "iataCode": "CZ",
+    "name": "China Southern Airlines"
+  },
+  {
+    "iataCode": "D2",
+    "name": "Severstal Aircompany"
+  },
+  {
+    "iataCode": "D3",
+    "name": "Daallo Airlines"
+  },
+  {
+    "iataCode": "D6",
+    "name": "Sunrise Airways Dominicana"
+  },
+  {
+    "iataCode": "D7",
+    "name": "AirAsia X"
+  },
+  {
+    "iataCode": "D8",
+    "name": "Norwegian Air International"
+  },
+  {
+    "iataCode": "D9",
+    "name": "Daallo Airlines Somalia"
+  },
+  {
+    "iataCode": "DA",
+    "name": "Dana Air"
+  },
+  {
+    "iataCode": "DB",
+    "name": "Brit Air"
+  },
+  {
+    "iataCode": "DC",
+    "name": "Volo Airways"
+  },
+  {
+    "iataCode": "DD",
+    "name": "Nok Air"
+  },
+  {
+    "iataCode": "DE",
+    "name": "Condor"
+  },
+  {
+    "iataCode": "DF",
+    "name": "Condor Berlin"
+  },
+  {
+    "iataCode": "DG",
+    "name": "Cebgo"
+  },
+  {
+    "iataCode": "DH",
+    "name": "FlyAden"
+  },
+  {
+    "iataCode": "DI",
+    "name": "Marabu Airlines"
+  },
+  {
+    "iataCode": "DL",
+    "name": "Delta Air Lines"
+  },
+  {
+    "iataCode": "DM",
+    "name": "Arajet"
+  },
+  {
+    "iataCode": "DN",
+    "name": "Dan Air"
+  },
+  {
+    "iataCode": "DO",
+    "name": "Sky High"
+  },
+  {
+    "iataCode": "DP",
+    "name": "Pobeda"
+  },
+  {
+    "iataCode": "DQ",
+    "name": "Alexandria Airlines"
+  },
+  {
+    "iataCode": "DR",
+    "name": "Ruili Airlines"
+  },
+  {
+    "iataCode": "DS",
+    "name": "easyJet Switzerland"
+  },
+  {
+    "iataCode": "DT",
+    "name": "Taag"
+  },
+  {
+    "iataCode": "DU",
+    "name": "Sky Jet"
+  },
+  {
+    "iataCode": "DV",
+    "name": "AirCompany SCAT"
+  },
+  {
+    "iataCode": "DX",
+    "name": "Danish Air"
+  },
+  {
+    "iataCode": "DY",
+    "name": "Norwegian Air Shuttle"
+  },
+  {
+    "iataCode": "DZ",
+    "name": "Donghai Airlines"
+  },
+  {
+    "iataCode": "E2",
+    "name": "Air Haifa"
+  },
+  {
+    "iataCode": "E3",
+    "name": "East Asia Airlines"
+  },
+  {
+    "iataCode": "E4",
+    "name": "ATA Areotaxi"
+  },
+  {
+    "iataCode": "E5",
+    "name": "Air Arabia Egypt"
+  },
+  {
+    "iataCode": "E9",
+    "name": "Evelop Airlines"
+  },
+  {
+    "iataCode": "EA",
+    "name": "Emerald Airlines"
+  },
+  {
+    "iataCode": "EB",
+    "name": "Wamos Air"
+  },
+  {
+    "iataCode": "EC",
+    "name": "easyJet Europe"
+  },
+  {
+    "iataCode": "ED",
+    "name": "AirExplore"
+  },
+  {
+    "iataCode": "EE",
+    "name": "Regional Jet"
+  },
+  {
+    "iataCode": "EG",
+    "name": "Aer Lingus UK"
+  },
+  {
+    "iataCode": "EI",
+    "name": "Aer Lingus"
+  },
+  {
+    "iataCode": "EJ",
+    "name": "ECAir"
+  },
+  {
+    "iataCode": "EK",
+    "name": "Emirates"
+  },
+  {
+    "iataCode": "EL",
+    "name": "Ellinair"
+  },
+  {
+    "iataCode": "EN",
+    "name": "Air Dolomiti"
+  },
+  {
+    "iataCode": "EP",
+    "name": "Iran Aseman Airlines"
+  },
+  {
+    "iataCode": "ER",
+    "name": "Serene Air"
+  },
+  {
+    "iataCode": "ES",
+    "name": "Estelar"
+  },
+  {
+    "iataCode": "ET",
+    "name": "Ethiopian Airlines"
+  },
+  {
+    "iataCode": "EU",
+    "name": "Chengdu Airlines"
+  },
+  {
+    "iataCode": "EW",
+    "name": "Eurowings"
+  },
+  {
+    "iataCode": "EY",
+    "name": "Etihad Airways"
+  },
+  {
+    "iataCode": "EZ",
+    "name": "Sun Air"
+  },
+  {
+    "iataCode": "F0",
+    "name": "Fly Jordan"
+  },
+  {
+    "iataCode": "F1",
+    "name": "Fly Brasil"
+  },
+  {
+    "iataCode": "F2",
+    "name": "Safarilink"
+  },
+  {
+    "iataCode": "F3",
+    "name": "flyadeal"
+  },
+  {
+    "iataCode": "F4",
+    "name": "Air Flamenco"
+  },
+  {
+    "iataCode": "F7",
+    "name": "LTD I Fly"
+  },
+  {
+    "iataCode": "F8",
+    "name": "Flair Airlines"
+  },
+  {
+    "iataCode": "F9",
+    "name": "Frontier Airlines"
+  },
+  {
+    "iataCode": "FA",
+    "name": "Safair"
+  },
+  {
+    "iataCode": "FB",
+    "name": "Bulgaria Air"
+  },
+  {
+    "iataCode": "FC",
+    "name": "Link Airways"
+  },
+  {
+    "iataCode": "FD",
+    "name": "Thai AirAsia"
+  },
+  {
+    "iataCode": "FG",
+    "name": "Ariana Afghan Airlines"
+  },
+  {
+    "iataCode": "FH",
+    "name": "Freebird Airlines"
+  },
+  {
+    "iataCode": "FI",
+    "name": "Icelandair"
+  },
+  {
+    "iataCode": "FJ",
+    "name": "Fiji Airways"
+  },
+  {
+    "iataCode": "FM",
+    "name": "Shanghai Airlines"
+  },
+  {
+    "iataCode": "FN",
+    "name": "Fastjet"
+  },
+  {
+    "iataCode": "FO",
+    "name": "Flybondi"
+  },
+  {
+    "iataCode": "FP",
+    "name": "Flypelican"
+  },
+  {
+    "iataCode": "FQ",
+    "name": "Crown Airlines"
+  },
+  {
+    "iataCode": "FR",
+    "name": "Ryanair"
+  },
+  {
+    "iataCode": "FS",
+    "name": "FlyArystan"
+  },
+  {
+    "iataCode": "FT",
+    "name": "FlyEgypt"
+  },
+  {
+    "iataCode": "FU",
+    "name": "Fuzhou Airlines"
+  },
+  {
+    "iataCode": "FV",
+    "name": "Rossiya Airlines"
+  },
+  {
+    "iataCode": "FW",
+    "name": "Ibex Airlines"
+  },
+  {
+    "iataCode": "FY",
+    "name": "FlyFirefly"
+  },
+  {
+    "iataCode": "FZ",
+    "name": "flydubai"
+  },
+  {
+    "iataCode": "G0",
+    "name": "Ghana International Airlines"
+  },
+  {
+    "iataCode": "G1",
+    "name": "Indya Airline Group"
+  },
+  {
+    "iataCode": "G3",
+    "name": "GOL"
+  },
+  {
+    "iataCode": "G4",
+    "name": "Allegiant Air"
+  },
+  {
+    "iataCode": "G5",
+    "name": "China Express Airlines"
+  },
+  {
+    "iataCode": "G6",
+    "name": "Aura Airlines"
+  },
+  {
+    "iataCode": "G7",
+    "name": "GoJet Airlines"
+  },
+  {
+    "iataCode": "G9",
+    "name": "Air Arabia"
+  },
+  {
+    "iataCode": "GA",
+    "name": "Garuda Indonesia"
+  },
+  {
+    "iataCode": "GE",
+    "name": "Global Aviation"
+  },
+  {
+    "iataCode": "GF",
+    "name": "Gulf Air"
+  },
+  {
+    "iataCode": "GH",
+    "name": "Georgian Airlines"
+  },
+  {
+    "iataCode": "GJ",
+    "name": "Loong Air"
+  },
+  {
+    "iataCode": "GK",
+    "name": "Jetstar Japan"
+  },
+  {
+    "iataCode": "GL",
+    "name": "Air Greenland"
+  },
+  {
+    "iataCode": "GM",
+    "name": "Germania Flug"
+  },
+  {
+    "iataCode": "GN",
+    "name": "GNB Linhas Aereas"
+  },
+  {
+    "iataCode": "GO",
+    "name": "Air Ghana"
+  },
+  {
+    "iataCode": "GP",
+    "name": "APG Airlines"
+  },
+  {
+    "iataCode": "GQ",
+    "name": "Sky Express"
+  },
+  {
+    "iataCode": "GT",
+    "name": "Air Guilin"
+  },
+  {
+    "iataCode": "GV",
+    "name": "Grant Aviation"
+  },
+  {
+    "iataCode": "GW",
+    "name": "Costa Rica Green Airways"
+  },
+  {
+    "iataCode": "GX",
+    "name": "GX Airlines"
+  },
+  {
+    "iataCode": "GY",
+    "name": "Colorful GuiZhou Airlines"
+  },
+  {
+    "iataCode": "GZ",
+    "name": "Air Rarotonga"
+  },
+  {
+    "iataCode": "H2",
+    "name": "Sky Airline"
+  },
+  {
+    "iataCode": "H3",
+    "name": "Hello Jets"
+  },
+  {
+    "iataCode": "H5",
+    "name": "CM Airlines"
+  },
+  {
+    "iataCode": "H6",
+    "name": "European Air Charter"
+  },
+  {
+    "iataCode": "H7",
+    "name": "HiSky"
+  },
+  {
+    "iataCode": "H8",
+    "name": "Sky Airline Peru"
+  },
+  {
+    "iataCode": "H9",
+    "name": "Himalaya Airlines"
+  },
+  {
+    "iataCode": "HA",
+    "name": "Hawaiian Airlines"
+  },
+  {
+    "iataCode": "HC",
+    "name": "Air Senegal"
+  },
+  {
+    "iataCode": "HD",
+    "name": "Air Do"
+  },
+  {
+    "iataCode": "HF",
+    "name": "Air Cote D'Ivoire"
+  },
+  {
+    "iataCode": "HG",
+    "name": "Hala Air"
+  },
+  {
+    "iataCode": "HH",
+    "name": "Qanot Sharq"
+  },
+  {
+    "iataCode": "HI",
+    "name": "Papillon Airways"
+  },
+  {
+    "iataCode": "HK",
+    "name": "Skippers Aviation"
+  },
+  {
+    "iataCode": "HM",
+    "name": "Air Seychelles"
+  },
+  {
+    "iataCode": "HN",
+    "name": "Heston Airlines"
+  },
+  {
+    "iataCode": "HO",
+    "name": "Juneyao Airlines"
+  },
+  {
+    "iataCode": "HP",
+    "name": "Amapola"
+  },
+  {
+    "iataCode": "HR",
+    "name": "Hahn Air Lines"
+  },
+  {
+    "iataCode": "HS",
+    "name": "Heli Securite"
+  },
+  {
+    "iataCode": "HT",
+    "name": "Air Horizont"
+  },
+  {
+    "iataCode": "HU",
+    "name": "Hainan Airlines"
+  },
+  {
+    "iataCode": "HV",
+    "name": "Transavia"
+  },
+  {
+    "iataCode": "HW",
+    "name": "North-Wright Airways"
+  },
+  {
+    "iataCode": "HX",
+    "name": "Hong Kong Airlines"
+  },
+  {
+    "iataCode": "HY",
+    "name": "Uzbekistan Airways"
+  },
+  {
+    "iataCode": "HZ",
+    "name": "Aurora Airlines"
+  },
+  {
+    "iataCode": "I2",
+    "name": "Iberia Express"
+  },
+  {
+    "iataCode": "I3",
+    "name": "InnoAviation"
+  },
+  {
+    "iataCode": "I5",
+    "name": "AirAsia (India)"
+  },
+  {
+    "iataCode": "I6",
+    "name": "MexicanaLink"
+  },
+  {
+    "iataCode": "I7",
+    "name": "IndiaOne Air"
+  },
+  {
+    "iataCode": "I8",
+    "name": "Izhavia"
+  },
+  {
+    "iataCode": "IA",
+    "name": "Iraqi Airways"
+  },
+  {
+    "iataCode": "IB",
+    "name": "Iberia"
+  },
+  {
+    "iataCode": "IC",
+    "name": "Fly91"
+  },
+  {
+    "iataCode": "ID",
+    "name": "Batik Air Indonesia"
+  },
+  {
+    "iataCode": "IE",
+    "name": "Solomon Airlines"
+  },
+  {
+    "iataCode": "IF",
+    "name": "Fly Baghdad"
+  },
+  {
+    "iataCode": "IG",
+    "name": "Global Aviation dba GEA"
+  },
+  {
+    "iataCode": "IJ",
+    "name": "Spring Airlines Japan"
+  },
+  {
+    "iataCode": "IL",
+    "name": "Trigana Air"
+  },
+  {
+    "iataCode": "IN",
+    "name": "Nam Air"
+  },
+  {
+    "iataCode": "IO",
+    "name": "IrAero"
+  },
+  {
+    "iataCode": "IP",
+    "name": "Pelita Air"
+  },
+  {
+    "iataCode": "IQ",
+    "name": "Vietjet Qazaqstan"
+  },
+  {
+    "iataCode": "IR",
+    "name": "Iran Air"
+  },
+  {
+    "iataCode": "IS",
+    "name": "AIS Airlines"
+  },
+  {
+    "iataCode": "IT",
+    "name": "Tigerair Taiwan"
+  },
+  {
+    "iataCode": "IU",
+    "name": "Super Air Jet"
+  },
+  {
+    "iataCode": "IV",
+    "name": "Cardiff Aviation Malta"
+  },
+  {
+    "iataCode": "IW",
+    "name": "Wings Abadi Airlines"
+  },
+  {
+    "iataCode": "IX",
+    "name": "Air India Express"
+  },
+  {
+    "iataCode": "IY",
+    "name": "Yemen Airways"
+  },
+  {
+    "iataCode": "IZ",
+    "name": "Arkia Israeli Airlines"
+  },
+  {
+    "iataCode": "J0",
+    "name": "Buffalo Airways Ltd."
+  },
+  {
+    "iataCode": "J2",
+    "name": "Azerbaijan Airlines"
+  },
+  {
+    "iataCode": "J3",
+    "name": "Northwestern Air"
+  },
+  {
+    "iataCode": "J4",
+    "name": "Badr Airlines"
+  },
+  {
+    "iataCode": "J5",
+    "name": "Alaska Seaplane"
+  },
+  {
+    "iataCode": "J7",
+    "name": "FlyGabon"
+  },
+  {
+    "iataCode": "J8",
+    "name": "Berjaya Air"
+  },
+  {
+    "iataCode": "J9",
+    "name": "Jazeera Airways"
+  },
+  {
+    "iataCode": "JA",
+    "name": "JetSMART"
+  },
+  {
+    "iataCode": "JB",
+    "name": "Helijet"
+  },
+  {
+    "iataCode": "JC",
+    "name": "Japan Air Commuter"
+  },
+  {
+    "iataCode": "JD",
+    "name": "Beijing Capital Airlines"
+  },
+  {
+    "iataCode": "JH",
+    "name": "Fuji Dream Airlines"
+  },
+  {
+    "iataCode": "JI",
+    "name": "Meraj Air"
+  },
+  {
+    "iataCode": "JJ",
+    "name": "LATAM Airlines Brasil"
+  },
+  {
+    "iataCode": "JL",
+    "name": "Japan Airlines"
+  },
+  {
+    "iataCode": "JM",
+    "name": "Jambojet Limited"
+  },
+  {
+    "iataCode": "JN",
+    "name": "Alaska Air Transit"
+  },
+  {
+    "iataCode": "JO",
+    "name": "Royal Wings"
+  },
+  {
+    "iataCode": "JP",
+    "name": "Jettime"
+  },
+  {
+    "iataCode": "JQ",
+    "name": "Jetstar"
+  },
+  {
+    "iataCode": "JR",
+    "name": "Joy Air"
+  },
+  {
+    "iataCode": "JS",
+    "name": "Air Koryo"
+  },
+  {
+    "iataCode": "JT",
+    "name": "Lion Airlines"
+  },
+  {
+    "iataCode": "JU",
+    "name": "Air Serbia"
+  },
+  {
+    "iataCode": "JV",
+    "name": "Bearskin Lake Air Services"
+  },
+  {
+    "iataCode": "JX",
+    "name": "STARLUX Airlines"
+  },
+  {
+    "iataCode": "JY",
+    "name": "InterCaribbean Airways"
+  },
+  {
+    "iataCode": "JZ",
+    "name": "JetSMART Peru"
+  },
+  {
+    "iataCode": "K1",
+    "name": "Kostromskie avialinii"
+  },
+  {
+    "iataCode": "K2",
+    "name": "Yute Commuter Service"
+  },
+  {
+    "iataCode": "K6",
+    "name": "Air Cambodia"
+  },
+  {
+    "iataCode": "K7",
+    "name": "Mingalar Airlines"
+  },
+  {
+    "iataCode": "K8",
+    "name": "InterJet West"
+  },
+  {
+    "iataCode": "KA",
+    "name": "Aero Nomad"
+  },
+  {
+    "iataCode": "KB",
+    "name": "Drukair"
+  },
+  {
+    "iataCode": "KC",
+    "name": "Air Astana"
+  },
+  {
+    "iataCode": "KE",
+    "name": "Korean Air"
+  },
+  {
+    "iataCode": "KF",
+    "name": "Blue1"
+  },
+  {
+    "iataCode": "KG",
+    "name": "Key Lime Air"
+  },
+  {
+    "iataCode": "KI",
+    "name": "Kaiserair"
+  },
+  {
+    "iataCode": "KJ",
+    "name": "AirZeta"
+  },
+  {
+    "iataCode": "KK",
+    "name": "LEAV Aviation"
+  },
+  {
+    "iataCode": "KL",
+    "name": "KLM"
+  },
+  {
+    "iataCode": "KM",
+    "name": "KM Malta Airlines"
+  },
+  {
+    "iataCode": "KN",
+    "name": "China United Airlines"
+  },
+  {
+    "iataCode": "KO",
+    "name": "Alaska Central Express"
+  },
+  {
+    "iataCode": "KP",
+    "name": "ASKY"
+  },
+  {
+    "iataCode": "KQ",
+    "name": "Kenya Airways"
+  },
+  {
+    "iataCode": "KR",
+    "name": "Cambodia Airways"
+  },
+  {
+    "iataCode": "KS",
+    "name": "Flyjaya"
+  },
+  {
+    "iataCode": "KT",
+    "name": "AirAsia Cambodia"
+  },
+  {
+    "iataCode": "KU",
+    "name": "Kuwait Airways"
+  },
+  {
+    "iataCode": "KV",
+    "name": "Krasavia"
+  },
+  {
+    "iataCode": "KW",
+    "name": "Korea Express Air"
+  },
+  {
+    "iataCode": "KX",
+    "name": "Cayman Airways"
+  },
+  {
+    "iataCode": "KY",
+    "name": "Kunming Airlines"
+  },
+  {
+    "iataCode": "L1",
+    "name": "Total Linhas Aereas"
+  },
+  {
+    "iataCode": "L5",
+    "name": "Red Air"
+  },
+  {
+    "iataCode": "L6",
+    "name": "Mauritania Airlines"
+  },
+  {
+    "iataCode": "L8",
+    "name": "Lulutai Airlines"
+  },
+  {
+    "iataCode": "L9",
+    "name": "Lumiwings"
+  },
+  {
+    "iataCode": "LA",
+    "name": "LATAM Airlines"
+  },
+  {
+    "iataCode": "LB",
+    "name": "Libyan Express"
+  },
+  {
+    "iataCode": "LC",
+    "name": "La Costena"
+  },
+  {
+    "iataCode": "LE",
+    "name": "St Barth Executive"
+  },
+  {
+    "iataCode": "LF",
+    "name": "Contour Airlines"
+  },
+  {
+    "iataCode": "LG",
+    "name": "Luxair"
+  },
+  {
+    "iataCode": "LH",
+    "name": "Lufthansa"
+  },
+  {
+    "iataCode": "LI",
+    "name": "Liat"
+  },
+  {
+    "iataCode": "LJ",
+    "name": "Jin Air"
+  },
+  {
+    "iataCode": "LK",
+    "name": "Lao Skyway"
+  },
+  {
+    "iataCode": "LN",
+    "name": "Libyan Airlines"
+  },
+  {
+    "iataCode": "LO",
+    "name": "LOT Polish Airlines"
+  },
+  {
+    "iataCode": "LP",
+    "name": "LATAM Airlines Peru"
+  },
+  {
+    "iataCode": "LQ",
+    "name": "Lanmei Airlines"
+  },
+  {
+    "iataCode": "LR",
+    "name": "Avianca Costa Rica"
+  },
+  {
+    "iataCode": "LS",
+    "name": "Jet2"
+  },
+  {
+    "iataCode": "LT",
+    "name": "LongJiang Airlines"
+  },
+  {
+    "iataCode": "LU",
+    "name": "LATAM Airlines Chile"
+  },
+  {
+    "iataCode": "LV",
+    "name": "Airzena"
+  },
+  {
+    "iataCode": "LW",
+    "name": "Lauda Europe"
+  },
+  {
+    "iataCode": "LX",
+    "name": "SWISS"
+  },
+  {
+    "iataCode": "LY",
+    "name": "EL AL"
+  },
+  {
+    "iataCode": "LZ",
+    "name": "Air Link"
+  },
+  {
+    "iataCode": "M0",
+    "name": "Aero Mongolia"
+  },
+  {
+    "iataCode": "M1",
+    "name": "Maryland Air"
+  },
+  {
+    "iataCode": "M2",
+    "name": "MHS Aviation"
+  },
+  {
+    "iataCode": "M5",
+    "name": "Kenmore Air"
+  },
+  {
+    "iataCode": "M8",
+    "name": "Euroavia Airlines"
+  },
+  {
+    "iataCode": "M9",
+    "name": "Motor Sich"
+  },
+  {
+    "iataCode": "MA",
+    "name": "Elitavia Malta"
+  },
+  {
+    "iataCode": "MB",
+    "name": "Chrono Jet"
+  },
+  {
+    "iataCode": "MD",
+    "name": "Madagascar Airlines"
+  },
+  {
+    "iataCode": "ME",
+    "name": "Middle East Airlines"
+  },
+  {
+    "iataCode": "MF",
+    "name": "Xiamen Airlines"
+  },
+  {
+    "iataCode": "MH",
+    "name": "Malaysia Airlines"
+  },
+  {
+    "iataCode": "MI",
+    "name": "Freebird Europe"
+  },
+  {
+    "iataCode": "MJ",
+    "name": "L"
+  },
+  {
+    "iataCode": "MK",
+    "name": "Air Mauritius"
+  },
+  {
+    "iataCode": "ML",
+    "name": "Sky Mali"
+  },
+  {
+    "iataCode": "MM",
+    "name": "Peach Aviation"
+  },
+  {
+    "iataCode": "MO",
+    "name": "Calm Air"
+  },
+  {
+    "iataCode": "MP",
+    "name": "Martinair"
+  },
+  {
+    "iataCode": "MQ",
+    "name": "Envoy Air"
+  },
+  {
+    "iataCode": "MR",
+    "name": "Hunnu Air"
+  },
+  {
+    "iataCode": "MS",
+    "name": "Egyptair"
+  },
+  {
+    "iataCode": "MT",
+    "name": "Malta MedAir"
+  },
+  {
+    "iataCode": "MU",
+    "name": "China Eastern"
+  },
+  {
+    "iataCode": "MW",
+    "name": "Malta Air"
+  },
+  {
+    "iataCode": "MX",
+    "name": "Breeze Airways"
+  },
+  {
+    "iataCode": "MY",
+    "name": "AirBorneo"
+  },
+  {
+    "iataCode": "MZ",
+    "name": "Amakusa"
+  },
+  {
+    "iataCode": "N0",
+    "name": "Norse Atlantic Airways"
+  },
+  {
+    "iataCode": "N3",
+    "name": "Volaris El Salvador"
+  },
+  {
+    "iataCode": "N4",
+    "name": "Nord Wind"
+  },
+  {
+    "iataCode": "N7",
+    "name": "Nordic Regional"
+  },
+  {
+    "iataCode": "N8",
+    "name": "National Airlines"
+  },
+  {
+    "iataCode": "N9",
+    "name": "Shree Airlines"
+  },
+  {
+    "iataCode": "NA",
+    "name": "Nomad Aviation"
+  },
+  {
+    "iataCode": "NB",
+    "name": "Berniq Airways"
+  },
+  {
+    "iataCode": "ND",
+    "name": "FMI Air"
+  },
+  {
+    "iataCode": "NE",
+    "name": "Nesma Airlines"
+  },
+  {
+    "iataCode": "NF",
+    "name": "Air Vanuatu"
+  },
+  {
+    "iataCode": "NG",
+    "name": "Novair"
+  },
+  {
+    "iataCode": "NH",
+    "name": "ANA"
+  },
+  {
+    "iataCode": "NI",
+    "name": "Portugalia Airlines"
+  },
+  {
+    "iataCode": "NJ",
+    "name": "Ghadames Air"
+  },
+  {
+    "iataCode": "NL",
+    "name": "Amelia International"
+  },
+  {
+    "iataCode": "NN",
+    "name": "China Travel Tours Transp Svcs"
+  },
+  {
+    "iataCode": "NO",
+    "name": "Neos"
+  },
+  {
+    "iataCode": "NP",
+    "name": "Nile Air"
+  },
+  {
+    "iataCode": "NQ",
+    "name": "Air Japan Company"
+  },
+  {
+    "iataCode": "NR",
+    "name": "Manta Air"
+  },
+  {
+    "iataCode": "NS",
+    "name": "Hebei Airlines"
+  },
+  {
+    "iataCode": "NT",
+    "name": "Binter Canarias"
+  },
+  {
+    "iataCode": "NU",
+    "name": "Japan Transocean Air"
+  },
+  {
+    "iataCode": "NV",
+    "name": "Iranian Naft Airlines"
+  },
+  {
+    "iataCode": "NX",
+    "name": "Air Macau"
+  },
+  {
+    "iataCode": "NY",
+    "name": "Air Iceland Connect"
+  },
+  {
+    "iataCode": "NZ",
+    "name": "Air New Zealand"
+  },
+  {
+    "iataCode": "O2",
+    "name": "Hopscotch Air"
+  },
+  {
+    "iataCode": "O4",
+    "name": "Andes Lineas Aereas"
+  },
+  {
+    "iataCode": "O7",
+    "name": "Orenburg"
+  },
+  {
+    "iataCode": "O8",
+    "name": "Marathon Airlines"
+  },
+  {
+    "iataCode": "O9",
+    "name": "NOVA Airways"
+  },
+  {
+    "iataCode": "OA",
+    "name": "Olympic Air"
+  },
+  {
+    "iataCode": "OB",
+    "name": "BoA"
+  },
+  {
+    "iataCode": "OC",
+    "name": "Oriental Air Bridge"
+  },
+  {
+    "iataCode": "OD",
+    "name": "Batik Air Malaysia"
+  },
+  {
+    "iataCode": "OF",
+    "name": "Overland Airways"
+  },
+  {
+    "iataCode": "OH",
+    "name": "PSA Airlines"
+  },
+  {
+    "iataCode": "OI",
+    "name": "Hinterland Aviation"
+  },
+  {
+    "iataCode": "OJ",
+    "name": "NyxAir"
+  },
+  {
+    "iataCode": "OL",
+    "name": "Polynesian Airline of Samoa"
+  },
+  {
+    "iataCode": "OM",
+    "name": "MIAT Mongolian Airlines"
+  },
+  {
+    "iataCode": "OO",
+    "name": "SkyWest Airlines"
+  },
+  {
+    "iataCode": "OP",
+    "name": "PassionAir"
+  },
+  {
+    "iataCode": "OQ",
+    "name": "Chongqing Airlines"
+  },
+  {
+    "iataCode": "OR",
+    "name": "TUIfly Netherlands"
+  },
+  {
+    "iataCode": "OS",
+    "name": "Austrian Airlines"
+  },
+  {
+    "iataCode": "OU",
+    "name": "Croatia Airlines"
+  },
+  {
+    "iataCode": "OV",
+    "name": "SalamAir"
+  },
+  {
+    "iataCode": "OY",
+    "name": "Omni Air International"
+  },
+  {
+    "iataCode": "OZ",
+    "name": "Asiana Airlines"
+  },
+  {
+    "iataCode": "P0",
+    "name": "Proflight Zambia"
+  },
+  {
+    "iataCode": "P2",
+    "name": "Airkenya Express"
+  },
+  {
+    "iataCode": "P3",
+    "name": "Porter Airlines Inc."
+  },
+  {
+    "iataCode": "P4",
+    "name": "Air Peace"
+  },
+  {
+    "iataCode": "P5",
+    "name": "Wingo"
+  },
+  {
+    "iataCode": "P6",
+    "name": "Pascan"
+  },
+  {
+    "iataCode": "PA",
+    "name": "Airblue"
+  },
+  {
+    "iataCode": "PB",
+    "name": "PAL Airlines"
+  },
+  {
+    "iataCode": "PC",
+    "name": "Pegasus Airlines"
+  },
+  {
+    "iataCode": "PD",
+    "name": "Porter Airlines"
+  },
+  {
+    "iataCode": "PE",
+    "name": "Peoples"
+  },
+  {
+    "iataCode": "PF",
+    "name": "Air Sial"
+  },
+  {
+    "iataCode": "PG",
+    "name": "Bangkok Airways"
+  },
+  {
+    "iataCode": "PH",
+    "name": "Pionair Australia Pty Ltd"
+  },
+  {
+    "iataCode": "PI",
+    "name": "Small Fly Co"
+  },
+  {
+    "iataCode": "PJ",
+    "name": "Air Saint-Pierre"
+  },
+  {
+    "iataCode": "PK",
+    "name": "Pakistan International Airlines"
+  },
+  {
+    "iataCode": "PM",
+    "name": "Canaryfly"
+  },
+  {
+    "iataCode": "PN",
+    "name": "West Air"
+  },
+  {
+    "iataCode": "PP",
+    "name": "Propair Inc"
+  },
+  {
+    "iataCode": "PQ",
+    "name": "Skyup Airlines"
+  },
+  {
+    "iataCode": "PR",
+    "name": "Philippine Airlines"
+  },
+  {
+    "iataCode": "PT",
+    "name": "Piedmont Airlines"
+  },
+  {
+    "iataCode": "PU",
+    "name": "Plus Ultra"
+  },
+  {
+    "iataCode": "PV",
+    "name": "Saint Barth Commuter"
+  },
+  {
+    "iataCode": "PW",
+    "name": "Precision Air Services"
+  },
+  {
+    "iataCode": "PX",
+    "name": "Air Niugini"
+  },
+  {
+    "iataCode": "PY",
+    "name": "Surinam Airways"
+  },
+  {
+    "iataCode": "PZ",
+    "name": "LATAM Airlines Paraguay"
+  },
+  {
+    "iataCode": "Q2",
+    "name": "Maldivian"
+  },
+  {
+    "iataCode": "Q3",
+    "name": "Anguilla Air Services"
+  },
+  {
+    "iataCode": "Q5",
+    "name": "Forty Mile Air"
+  },
+  {
+    "iataCode": "Q6",
+    "name": "Volaris Costa Rica"
+  },
+  {
+    "iataCode": "Q8",
+    "name": "Trans Air Congo"
+  },
+  {
+    "iataCode": "Q9",
+    "name": "Wataniya Airways"
+  },
+  {
+    "iataCode": "QA",
+    "name": "Queen Bilqis Airways"
+  },
+  {
+    "iataCode": "QB",
+    "name": "Qeshm Air"
+  },
+  {
+    "iataCode": "QC",
+    "name": "Camair-Co"
+  },
+  {
+    "iataCode": "QD",
+    "name": "JC International Airlines"
+  },
+  {
+    "iataCode": "QF",
+    "name": "Qantas"
+  },
+  {
+    "iataCode": "QG",
+    "name": "Citilink Indonesia"
+  },
+  {
+    "iataCode": "QH",
+    "name": "Bamboo Airways"
+  },
+  {
+    "iataCode": "QI",
+    "name": "Ibom Airlines"
+  },
+  {
+    "iataCode": "QK",
+    "name": "Jazz Aviation LP"
+  },
+  {
+    "iataCode": "QL",
+    "name": "Laser"
+  },
+  {
+    "iataCode": "QM",
+    "name": "Monacair"
+  },
+  {
+    "iataCode": "QP",
+    "name": "Akasa Air"
+  },
+  {
+    "iataCode": "QR",
+    "name": "Qatar Airways"
+  },
+  {
+    "iataCode": "QS",
+    "name": "Smartwings"
+  },
+  {
+    "iataCode": "QU",
+    "name": "Skyline Express Airlines"
+  },
+  {
+    "iataCode": "QV",
+    "name": "Lao Airlines"
+  },
+  {
+    "iataCode": "QW",
+    "name": "Qingdao Airlines"
+  },
+  {
+    "iataCode": "QX",
+    "name": "Horizon Air"
+  },
+  {
+    "iataCode": "QZ",
+    "name": "Indonesia AirAsia"
+  },
+  {
+    "iataCode": "R2",
+    "name": "Groupe Transair"
+  },
+  {
+    "iataCode": "R3",
+    "name": "Yakutia"
+  },
+  {
+    "iataCode": "R4",
+    "name": "Rano Air"
+  },
+  {
+    "iataCode": "R5",
+    "name": "Jordan Aviation"
+  },
+  {
+    "iataCode": "R6",
+    "name": "DAT LT"
+  },
+  {
+    "iataCode": "R7",
+    "name": "7 AIR"
+  },
+  {
+    "iataCode": "R8",
+    "name": "Sky Fru"
+  },
+  {
+    "iataCode": "RA",
+    "name": "Nepal Airlines"
+  },
+  {
+    "iataCode": "RB",
+    "name": "Syrian Arab Airlines"
+  },
+  {
+    "iataCode": "RC",
+    "name": "Atlantic Airways Faroe Islands"
+  },
+  {
+    "iataCode": "RD",
+    "name": "Easy Charter"
+  },
+  {
+    "iataCode": "RE",
+    "name": "Airhub Airlines"
+  },
+  {
+    "iataCode": "RF",
+    "name": "Aero K"
+  },
+  {
+    "iataCode": "RG",
+    "name": "Rotana Jet"
+  },
+  {
+    "iataCode": "RI",
+    "name": "Rimbun Air"
+  },
+  {
+    "iataCode": "RJ",
+    "name": "Royal Jordanian"
+  },
+  {
+    "iataCode": "RL",
+    "name": "Royal Flight Airlines"
+  },
+  {
+    "iataCode": "RM",
+    "name": "Air Dilijans"
+  },
+  {
+    "iataCode": "RN",
+    "name": "Eswatini Air"
+  },
+  {
+    "iataCode": "RO",
+    "name": "TAROM"
+  },
+  {
+    "iataCode": "RP",
+    "name": "Base Kft"
+  },
+  {
+    "iataCode": "RQ",
+    "name": "Kam Air"
+  },
+  {
+    "iataCode": "RS",
+    "name": "Air Seoul"
+  },
+  {
+    "iataCode": "RT",
+    "name": "UVT Aero"
+  },
+  {
+    "iataCode": "RV",
+    "name": "Air Canada Rouge"
+  },
+  {
+    "iataCode": "RW",
+    "name": "Royal Air Charter"
+  },
+  {
+    "iataCode": "RX",
+    "name": "Riyadh Air"
+  },
+  {
+    "iataCode": "RY",
+    "name": "Jiangxi Air"
+  },
+  {
+    "iataCode": "RZ",
+    "name": "Sansa"
+  },
+  {
+    "iataCode": "S0",
+    "name": "Aerolineas Sosa"
+  },
+  {
+    "iataCode": "S2",
+    "name": "Star Marianas Air"
+  },
+  {
+    "iataCode": "S4",
+    "name": "Azores Airlines"
+  },
+  {
+    "iataCode": "S6",
+    "name": "Sunrise Airways"
+  },
+  {
+    "iataCode": "S7",
+    "name": "S7 Airlines"
+  },
+  {
+    "iataCode": "S8",
+    "name": "Sounds Air"
+  },
+  {
+    "iataCode": "S9",
+    "name": "Tri-State Charter"
+  },
+  {
+    "iataCode": "SA",
+    "name": "South African Airways"
+  },
+  {
+    "iataCode": "SB",
+    "name": "Aircalin"
+  },
+  {
+    "iataCode": "SC",
+    "name": "Shandong Airlines"
+  },
+  {
+    "iataCode": "SD",
+    "name": "Sudan Airways"
+  },
+  {
+    "iataCode": "SE",
+    "name": "Sky Vision Airlines"
+  },
+  {
+    "iataCode": "SG",
+    "name": "Spicejet"
+  },
+  {
+    "iataCode": "SH",
+    "name": "Sharp Airlines"
+  },
+  {
+    "iataCode": "SI",
+    "name": "Sierra Pacific Airlines"
+  },
+  {
+    "iataCode": "SJ",
+    "name": "Sriwijaya Air"
+  },
+  {
+    "iataCode": "SK",
+    "name": "SAS"
+  },
+  {
+    "iataCode": "SL",
+    "name": "Thai Lion Air"
+  },
+  {
+    "iataCode": "SM",
+    "name": "Air Cairo"
+  },
+  {
+    "iataCode": "SN",
+    "name": "Brussels Airlines"
+  },
+  {
+    "iataCode": "SO",
+    "name": "Sunair Aviation"
+  },
+  {
+    "iataCode": "SP",
+    "name": "SATA - Air Acores"
+  },
+  {
+    "iataCode": "SQ",
+    "name": "Singapore Airlines"
+  },
+  {
+    "iataCode": "SS",
+    "name": "Corsair"
+  },
+  {
+    "iataCode": "ST",
+    "name": "Air Thanlwin"
+  },
+  {
+    "iataCode": "SU",
+    "name": "Aeroflot"
+  },
+  {
+    "iataCode": "SV",
+    "name": "Saudia"
+  },
+  {
+    "iataCode": "SX",
+    "name": "Skywagon"
+  },
+  {
+    "iataCode": "SY",
+    "name": "Sun Country Airlines"
+  },
+  {
+    "iataCode": "SZ",
+    "name": "Somon Air"
+  },
+  {
+    "iataCode": "T3",
+    "name": "Eastern Airways"
+  },
+  {
+    "iataCode": "T5",
+    "name": "Turkmenistan"
+  },
+  {
+    "iataCode": "T6",
+    "name": "AirSWIFT"
+  },
+  {
+    "iataCode": "T7",
+    "name": "Twin Jet"
+  },
+  {
+    "iataCode": "TA",
+    "name": "Taca"
+  },
+  {
+    "iataCode": "TB",
+    "name": "TUI Fly Belgium"
+  },
+  {
+    "iataCode": "TC",
+    "name": "Air Tanzania"
+  },
+  {
+    "iataCode": "TE",
+    "name": "IGAvion"
+  },
+  {
+    "iataCode": "TF",
+    "name": "Braathens Regional Airways"
+  },
+  {
+    "iataCode": "TG",
+    "name": "Thai Airways"
+  },
+  {
+    "iataCode": "TI",
+    "name": "Tailwind Airlines"
+  },
+  {
+    "iataCode": "TJ",
+    "name": "Tradewind Aviation"
+  },
+  {
+    "iataCode": "TK",
+    "name": "Turkish Airlines"
+  },
+  {
+    "iataCode": "TL",
+    "name": "Airnorth"
+  },
+  {
+    "iataCode": "TM",
+    "name": "Lam"
+  },
+  {
+    "iataCode": "TN",
+    "name": "Air Tahiti Nui"
+  },
+  {
+    "iataCode": "TO",
+    "name": "Transavia France"
+  },
+  {
+    "iataCode": "TP",
+    "name": "TAP Air Portugal"
+  },
+  {
+    "iataCode": "TQ",
+    "name": "Tandem Aero"
+  },
+  {
+    "iataCode": "TR",
+    "name": "Scoot"
+  },
+  {
+    "iataCode": "TS",
+    "name": "Air Transat"
+  },
+  {
+    "iataCode": "TU",
+    "name": "Tunisair"
+  },
+  {
+    "iataCode": "TV",
+    "name": "Tibet Airlines"
+  },
+  {
+    "iataCode": "TW",
+    "name": "T'way Air"
+  },
+  {
+    "iataCode": "TX",
+    "name": "Air Caraibes"
+  },
+  {
+    "iataCode": "TY",
+    "name": "Air Caledonie"
+  },
+  {
+    "iataCode": "TZ",
+    "name": "Thai SmartLynx"
+  },
+  {
+    "iataCode": "U1",
+    "name": "Aviabus"
+  },
+  {
+    "iataCode": "U2",
+    "name": "easyJet UK"
+  },
+  {
+    "iataCode": "U3",
+    "name": "Avion Express"
+  },
+  {
+    "iataCode": "U4",
+    "name": "Buddha Air"
+  },
+  {
+    "iataCode": "U5",
+    "name": "SkyUp MT"
+  },
+  {
+    "iataCode": "U6",
+    "name": "Ural Airlines"
+  },
+  {
+    "iataCode": "U8",
+    "name": "TUS Airways"
+  },
+  {
+    "iataCode": "UA",
+    "name": "United Airlines"
+  },
+  {
+    "iataCode": "UB",
+    "name": "Myanmar National Airlines"
+  },
+  {
+    "iataCode": "UD",
+    "name": "UR Airlines"
+  },
+  {
+    "iataCode": "UE",
+    "name": "Ultimate Jetcharters"
+  },
+  {
+    "iataCode": "UF",
+    "name": "Petroleum Air Services"
+  },
+  {
+    "iataCode": "UG",
+    "name": "Tunisair Express"
+  },
+  {
+    "iataCode": "UH",
+    "name": "Silk Avia"
+  },
+  {
+    "iataCode": "UI",
+    "name": "Auric Air"
+  },
+  {
+    "iataCode": "UJ",
+    "name": "USA Jet Airlines"
+  },
+  {
+    "iataCode": "UL",
+    "name": "SriLankan Airlines"
+  },
+  {
+    "iataCode": "UM",
+    "name": "Air Zimbabwe"
+  },
+  {
+    "iataCode": "UO",
+    "name": "HK Express"
+  },
+  {
+    "iataCode": "UP",
+    "name": "Bahamasair"
+  },
+  {
+    "iataCode": "UQ",
+    "name": "Urumqi Airlines"
+  },
+  {
+    "iataCode": "UR",
+    "name": "Uganda Airlines"
+  },
+  {
+    "iataCode": "UT",
+    "name": "UTair Aviation"
+  },
+  {
+    "iataCode": "UU",
+    "name": "Air Austral"
+  },
+  {
+    "iataCode": "UV",
+    "name": "Universal Airways"
+  },
+  {
+    "iataCode": "UX",
+    "name": "Air Europa"
+  },
+  {
+    "iataCode": "UZ",
+    "name": "Buraq Air"
+  },
+  {
+    "iataCode": "V0",
+    "name": "Conviasa"
+  },
+  {
+    "iataCode": "V3",
+    "name": "Carpatair"
+  },
+  {
+    "iataCode": "V5",
+    "name": "Aerovias DAP"
+  },
+  {
+    "iataCode": "V6",
+    "name": "VI Airlink"
+  },
+  {
+    "iataCode": "V7",
+    "name": "Volotea"
+  },
+  {
+    "iataCode": "V8",
+    "name": "Iliamna Air Taxi"
+  },
+  {
+    "iataCode": "V9",
+    "name": "Vise Air Limited"
+  },
+  {
+    "iataCode": "VA",
+    "name": "Virgin Australia"
+  },
+  {
+    "iataCode": "VB",
+    "name": "Viva"
+  },
+  {
+    "iataCode": "VC",
+    "name": "Sterling Airways-Aleutian Airw"
+  },
+  {
+    "iataCode": "VE",
+    "name": "Clic Air"
+  },
+  {
+    "iataCode": "VF",
+    "name": "AJet"
+  },
+  {
+    "iataCode": "VH",
+    "name": "Virgin Pacific"
+  },
+  {
+    "iataCode": "VJ",
+    "name": "VietJet Air"
+  },
+  {
+    "iataCode": "VK",
+    "name": "ValueJet"
+  },
+  {
+    "iataCode": "VL",
+    "name": "Lufthansa City Airlines"
+  },
+  {
+    "iataCode": "VM",
+    "name": "Max Air"
+  },
+  {
+    "iataCode": "VN",
+    "name": "Vietnam Airlines"
+  },
+  {
+    "iataCode": "VP",
+    "name": "Villa Air"
+  },
+  {
+    "iataCode": "VQ",
+    "name": "Novo Air"
+  },
+  {
+    "iataCode": "VR",
+    "name": "Cabo Verde Airlines"
+  },
+  {
+    "iataCode": "VS",
+    "name": "Virgin Atlantic"
+  },
+  {
+    "iataCode": "VT",
+    "name": "Air Tahiti"
+  },
+  {
+    "iataCode": "VU",
+    "name": "Vietravel Airlines"
+  },
+  {
+    "iataCode": "VY",
+    "name": "Vueling"
+  },
+  {
+    "iataCode": "VZ",
+    "name": "Thai VietJet Air"
+  },
+  {
+    "iataCode": "W1",
+    "name": "World Experience Airline"
+  },
+  {
+    "iataCode": "W2",
+    "name": "FlexFlight"
+  },
+  {
+    "iataCode": "W3",
+    "name": "Arik Air"
+  },
+  {
+    "iataCode": "W4",
+    "name": "Wizz Air Malta"
+  },
+  {
+    "iataCode": "W5",
+    "name": "Mahan Airlines"
+  },
+  {
+    "iataCode": "W6",
+    "name": "Wizz Air"
+  },
+  {
+    "iataCode": "W7",
+    "name": "Makers Air"
+  },
+  {
+    "iataCode": "WA",
+    "name": "KLM Cityhopper"
+  },
+  {
+    "iataCode": "WB",
+    "name": "RwandAir"
+  },
+  {
+    "iataCode": "WC",
+    "name": "Avianca Honduras"
+  },
+  {
+    "iataCode": "WE",
+    "name": "PARATA AIR Inc"
+  },
+  {
+    "iataCode": "WF",
+    "name": "Wideroe"
+  },
+  {
+    "iataCode": "WI",
+    "name": "White Airways"
+  },
+  {
+    "iataCode": "WJ",
+    "name": "JetSMART Airlines"
+  },
+  {
+    "iataCode": "WK",
+    "name": "Edelweiss Air"
+  },
+  {
+    "iataCode": "WM",
+    "name": "Winair"
+  },
+  {
+    "iataCode": "WN",
+    "name": "Southwest Airlines"
+  },
+  {
+    "iataCode": "WO",
+    "name": "National Jet Express"
+  },
+  {
+    "iataCode": "WP",
+    "name": "Wasaya Airways"
+  },
+  {
+    "iataCode": "WQ",
+    "name": "Swift Air"
+  },
+  {
+    "iataCode": "WR",
+    "name": "WestJet Encore"
+  },
+  {
+    "iataCode": "WS",
+    "name": "WestJet"
+  },
+  {
+    "iataCode": "WT",
+    "name": "Swiftair S.A."
+  },
+  {
+    "iataCode": "WU",
+    "name": "Western Air"
+  },
+  {
+    "iataCode": "WX",
+    "name": "City Jet"
+  },
+  {
+    "iataCode": "WY",
+    "name": "Oman Air"
+  },
+  {
+    "iataCode": "WZ",
+    "name": "Red Wings"
+  },
+  {
+    "iataCode": "X2",
+    "name": "FlyX Aero"
+  },
+  {
+    "iataCode": "X3",
+    "name": "TUI fly Germany"
+  },
+  {
+    "iataCode": "X4",
+    "name": "Air Excursions"
+  },
+  {
+    "iataCode": "X5",
+    "name": "Air Europa Express"
+  },
+  {
+    "iataCode": "X8",
+    "name": "Airmax"
+  },
+  {
+    "iataCode": "X9",
+    "name": "Avion Express"
+  },
+  {
+    "iataCode": "XA",
+    "name": "XAir USA"
+  },
+  {
+    "iataCode": "XC",
+    "name": "Corendon Airlines"
+  },
+  {
+    "iataCode": "XE",
+    "name": "Delux Public Charter"
+  },
+  {
+    "iataCode": "XG",
+    "name": "USC"
+  },
+  {
+    "iataCode": "XJ",
+    "name": "Thai Airasia X"
+  },
+  {
+    "iataCode": "XK",
+    "name": "Air Corsica"
+  },
+  {
+    "iataCode": "XL",
+    "name": "LATAM Ecuador"
+  },
+  {
+    "iataCode": "XN",
+    "name": "Mexicana"
+  },
+  {
+    "iataCode": "XO",
+    "name": "South East Asian Airlines (SEAIR)"
+  },
+  {
+    "iataCode": "XP",
+    "name": "Avelo Airlines"
+  },
+  {
+    "iataCode": "XQ",
+    "name": "SunExpress"
+  },
+  {
+    "iataCode": "XR",
+    "name": "Corendon Airlines Europe"
+  },
+  {
+    "iataCode": "XT",
+    "name": "Aerlink"
+  },
+  {
+    "iataCode": "XU",
+    "name": "African Express Airways"
+  },
+  {
+    "iataCode": "XY",
+    "name": "Flynas"
+  },
+  {
+    "iataCode": "XZ",
+    "name": "Aeroitalia"
+  },
+  {
+    "iataCode": "Y2",
+    "name": "Air Century"
+  },
+  {
+    "iataCode": "Y3",
+    "name": "SpaceBee Airlines"
+  },
+  {
+    "iataCode": "Y4",
+    "name": "Volaris"
+  },
+  {
+    "iataCode": "Y5",
+    "name": "Hayways"
+  },
+  {
+    "iataCode": "Y6",
+    "name": "Fly Mode Flight Centre"
+  },
+  {
+    "iataCode": "Y7",
+    "name": "NordStar Airlines"
+  },
+  {
+    "iataCode": "Y8",
+    "name": "Suparna Airlines"
+  },
+  {
+    "iataCode": "Y9",
+    "name": "Sky Guard"
+  },
+  {
+    "iataCode": "YB",
+    "name": "Harbour Air"
+  },
+  {
+    "iataCode": "YC",
+    "name": "Yamal Airlines"
+  },
+  {
+    "iataCode": "YD",
+    "name": "Synergy Aviation"
+  },
+  {
+    "iataCode": "YE",
+    "name": "Yan Air"
+  },
+  {
+    "iataCode": "YH",
+    "name": "Sunsplash Aviation"
+  },
+  {
+    "iataCode": "YK",
+    "name": "Avia Traffic Company"
+  },
+  {
+    "iataCode": "YL",
+    "name": "Libyan Wings"
+  },
+  {
+    "iataCode": "YN",
+    "name": "Air Creebec"
+  },
+  {
+    "iataCode": "YO",
+    "name": "Heli Air Monaco"
+  },
+  {
+    "iataCode": "YQ",
+    "name": "TAR Aerolineas"
+  },
+  {
+    "iataCode": "YR",
+    "name": "Scenic Airlines"
+  },
+  {
+    "iataCode": "YS",
+    "name": "FlightLink"
+  },
+  {
+    "iataCode": "YT",
+    "name": "Yeti Airlines Domestic"
+  },
+  {
+    "iataCode": "YU",
+    "name": "EUROATLANTIC Airways"
+  },
+  {
+    "iataCode": "YV",
+    "name": "Mesa Airlines"
+  },
+  {
+    "iataCode": "YW",
+    "name": "Air Nostrum"
+  },
+  {
+    "iataCode": "YX",
+    "name": "Republic Airline"
+  },
+  {
+    "iataCode": "YZ",
+    "name": "LSM Airlines"
+  },
+  {
+    "iataCode": "Z0",
+    "name": "Norse Atlantic UK"
+  },
+  {
+    "iataCode": "Z2",
+    "name": "Philippines AirAsia"
+  },
+  {
+    "iataCode": "Z3",
+    "name": "Avion Express Brasil"
+  },
+  {
+    "iataCode": "Z4",
+    "name": "Fly Red Sea"
+  },
+  {
+    "iataCode": "Z6",
+    "name": "Sunrise Airways (Dominica)"
+  },
+  {
+    "iataCode": "Z8",
+    "name": "Amaszonas"
+  },
+  {
+    "iataCode": "ZA",
+    "name": "Sky Angkor Airlines"
+  },
+  {
+    "iataCode": "ZD",
+    "name": "EWA Air"
+  },
+  {
+    "iataCode": "ZE",
+    "name": "Eastar Jet"
+  },
+  {
+    "iataCode": "ZF",
+    "name": "AZUR air"
+  },
+  {
+    "iataCode": "ZG",
+    "name": "ZIPAIR Tokyo"
+  },
+  {
+    "iataCode": "ZH",
+    "name": "Shenzhen Airlines"
+  },
+  {
+    "iataCode": "ZL",
+    "name": "Rex Airlines"
+  },
+  {
+    "iataCode": "ZM",
+    "name": "Pegasus Asia"
+  },
+  {
+    "iataCode": "ZN",
+    "name": "Zambia Airways"
+  },
+  {
+    "iataCode": "ZO",
+    "name": "Zoom Air"
+  },
+  {
+    "iataCode": "ZP",
+    "name": "Paranair"
+  },
+  {
+    "iataCode": "ZQ",
+    "name": "German Airways"
+  },
+  {
+    "iataCode": "ZR",
+    "name": "Aviacon Zitotrans"
+  },
+  {
+    "iataCode": "ZS",
+    "name": "Solinair"
+  },
+  {
+    "iataCode": "ZT",
+    "name": "Titan Airways Limited"
+  },
+  {
+    "iataCode": "ZW",
+    "name": "Air Wisconsin Airlines"
+  },
+  {
+    "iataCode": "ZX",
+    "name": "Air Alliance"
+  }
+]
