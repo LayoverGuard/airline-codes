@@ -10,6 +10,8 @@ This repository contains a curated dataset of commercial passenger airline codes
 npm install @layoverguard/airline-codes
 ```
 
+> Install from npm using the scoped package name above. Installing directly from GitHub, for example `npm install layoverguard/airline-codes`, is not recommended because this repository is a workspace and the published package lives in `packages/js`.
+
 ## Usage
 
 ```ts
@@ -23,10 +25,10 @@ You can also access the raw list and lookup map:
 
 ```ts
 import {
-  airlines,
-  airlinesByIata,
-  getAirlineByIata,
-  hasAirlineIataCode,
+    airlines,
+    airlinesByIata,
+    getAirlineByIata,
+    hasAirlineIataCode,
 } from "@layoverguard/airline-codes";
 
 airlinesByIata["JU"];
@@ -55,8 +57,8 @@ Current data shape:
 
 ```ts
 type Airline = {
-  iataCode: string;
-  name: string;
+    iataCode: string;
+    name: string;
 };
 ```
 
